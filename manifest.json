@@ -1,7 +1,7 @@
 {
   "name": "Eleven Brothers Cricket Manager",
   "short_name": "Eleven Brothers",
-  "description": "Official Mobile Team Management & Excel Export App for Eleven Brothers Softball Cricket Team",
+  "description": "Official Mobile Team Management, Live Practice Scorer & Excel Export App for Eleven Brothers Softball Cricket Team",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#0D1E36",
